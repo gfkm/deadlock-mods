@@ -43,6 +43,21 @@
       "links": {},
       "releases": [
         {
+          "version": "3.6.2",
+          "date": "2026-12-16",
+          "tag": "bettermap-v3.6.2",
+          "assets": [
+            {
+              "file": "bettermap-v3.6.2.zip",
+              "label": null,
+              "size": 194977,
+              "sha256": "95e406839372ce30551b2d9b538545bb755a0128c483c277fffea037ff82e013",
+              "pak": "pak01_dir.vpk",
+              "vpkSha256": "04c254617232ad4b46fc3f43eec25c72d1d0627ab0d499d0bc3b69d4e2273da4"
+            }
+          ]
+        },
+        {
           "version": "3.6.1",
           "date": "2026-11-11",
           "tag": "bettermap-v3.6.1",
